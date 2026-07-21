@@ -228,7 +228,16 @@ MIT License — free to use for personal, educational, and commercial projects.
 
 ---
 
-## 👤 Author
+
+## 👨‍💻 Author
+
+Raj(John) K
+
+Cybersecurity Engineering Student | Full-Stack Developer | AI & Cloud Security Enthusiast
+
+- 🔗 GitHub: https://github.com/johncybersage
+- 💼 LinkedIn: https://www.linkedin.com/in/www.linkedin.com/in/raj-k-cybersec/
+
 
 Built with ❤️ for cybersecurity education and research.
 
