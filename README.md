@@ -34,9 +34,17 @@ An AI-powered web application that detects phishing emails using Machine Learnin
 
 ## 🖼️ Screenshots
 
-| Dashboard | Scan Page | Results |
-|-----------|-----------|---------|
-| Stats, charts, history | Paste or upload email | Full threat breakdown |
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Scan Page
+![Scan Page](docs/screenshots/scan.png)
+
+### Threat Analysis Results
+![Results](docs/screenshots/results.png)
+
+### History Page
+![History](docs/screenshots/history.png)
 
 ---
 
