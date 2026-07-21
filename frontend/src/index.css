@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cyber-bg text-white antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-cyber-bg; }
+  ::-webkit-scrollbar-thumb { @apply bg-cyber-border rounded-full; }
+}
+
+@layer components {
+  .cyber-card {
+    @apply bg-cyber-card border border-cyber-border rounded-xl p-6 backdrop-blur-sm;
+  }
+  .cyber-btn {
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-cyber-accent focus:ring-offset-2 focus:ring-offset-cyber-bg;
+  }
+  .cyber-btn-primary {
+    @apply cyber-btn bg-cyber-accent hover:bg-red-600 text-white shadow-lg hover:shadow-cyber-accent/30;
+  }
+  .cyber-btn-secondary {
+    @apply cyber-btn bg-cyber-border hover:bg-cyber-blue text-cyber-text hover:text-white;
+  }
+  .cyber-input {
+    @apply w-full bg-cyber-bg border border-cyber-border rounded-lg px-4 py-3 text-white placeholder-cyber-text/50 focus:outline-none focus:border-cyber-accent transition-colors;
+  }
+  .risk-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold;
+  }
+  mark.highlight {
+    @apply bg-yellow-400/30 text-yellow-300 rounded px-0.5;
+  }
+}
+
+/* Animated grid background */
+.bg-grid {
+  background-image: linear-gradient(rgba(26,26,78,0.4) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(26,26,78,0.4) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Glowing border animation */
+.glow-border {
+  box-shadow: 0 0 0 1px #e94560, 0 0 20px rgba(233,69,96,0.2);
+}

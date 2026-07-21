@@ -1,0 +1,19 @@
+import { Routes, Route } from 'react-router-dom'
+import Layout from './components/ui/Layout'
+import Dashboard from './pages/Dashboard'
+import ScanPage from './pages/ScanPage'
+import HistoryPage from './pages/HistoryPage'
+import ResultPage from './pages/ResultPage'
+
+export default function App() {
+  return (
+    <Layout>
+      <Routes>
+        <Route path="/" element={<Dashboard />} />
+        <Route path="/scan" element={<ScanPage />} />
+        <Route path="/history" element={<HistoryPage />} />
+        <Route path="/result/:scanId" element={<ResultPage />} />
+      </Routes>
+    </Layout>
+  )
+}
